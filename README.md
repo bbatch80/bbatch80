@@ -1,6 +1,6 @@
 # Hi, I'm Bobby 👋
 
-📍 Boston | 📊 Data Analytics | 🤖 ML/AI | 🖥️ Claude Code
+📍 Boston | 🤖 ML/AI | 🖥️ Claude Code | 📊 Data Analytics
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white) ![Claude](https://img.shields.io/badge/Claude-D97757?style=flat&logo=anthropic&logoColor=white) ![CLI](https://img.shields.io/badge/CLI-4D4D4D?style=flat&logo=windowsterminal&logoColor=white) ![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=flat&logo=powerbi&logoColor=black) ![Fabric](https://img.shields.io/badge/Microsoft_Fabric-0078D4?style=flat&logo=microsoft&logoColor=white) ![Snowflake](https://img.shields.io/badge/Snowflake-29B5E8?style=flat&logo=snowflake&logoColor=white) ![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat&logo=amazonwebservices&logoColor=white) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat&logo=postgresql&logoColor=white)
 
@@ -16,4 +16,4 @@
 
 ---
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/robert-batchelor-3b1a90a6/) [![Kaggle](https://img.shields.io/badge/Kaggle-20BEFF?style=flat&logo=kaggle&logoColor=white)](https://www.kaggle.com/bobbybatchelor)
+**Find me elsewhere:** [LinkedIn](https://www.linkedin.com/in/robert-batchelor-3b1a90a6/) · [Kaggle](https://www.kaggle.com/bobbybatchelor)
